@@ -57,4 +57,5 @@ Open the local URL displayed in the Terminal.
 ## Deployment
 
 - Live application: To be added after GitHub Pages deployment.
-- Backend API: To be added after Render deployment.
+- Backend API: https://cst3144-m01088037.onrender.com
+- Lessons API: https://cst3144-m01088037.onrender.com/lessons
