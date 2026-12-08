@@ -27,7 +27,7 @@ Lessons can be sorted in ascending or descending order by:
 - Allows users to add available lessons to the cart.
 - Decreases the displayed available spaces when a lesson is added.
 - Allows users to remove lessons from the cart.
-- Restores the displayed spaces when a lesson is removed.
+- Restores the displayed available spaces in the frontend when a lesson is removed.
 
 ## Checkout
 

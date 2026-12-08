@@ -18,8 +18,8 @@ The lesson booking application was tested locally using the frontend, backend, M
 
 ## Shopping Cart
 
-- Checked that adding a lesson decreases its available spaces.
-- Checked that removing a lesson restores its available spaces.
+- Checked that adding a lesson decreases the displayed available spaces in the frontend.
+- Checked that removing a lesson restores the displayed available spaces in the frontend.
 - Checked that adding lessons is disabled when no spaces are available.
 
 ## Checkout and Validation

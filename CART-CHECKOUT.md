@@ -3,9 +3,9 @@
 ## Shopping Cart
 
 - Users can add available lessons to the cart.
-- Adding a lesson decreases its available spaces.
+- Adding a lesson decreases the displayed available spaces in the frontend.
 - Users can remove lessons from the cart.
-- Removing a lesson restores its available spaces.
+- Removing a lesson restores the displayed available spaces in the frontend.
 - The cart displays the selected lessons and quantities.
 
 ## Checkout
