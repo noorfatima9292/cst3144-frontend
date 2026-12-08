@@ -11,8 +11,8 @@ const loadError = ref('')
 // Load lessons from the backend
 onMounted(() => {
   Promise.all([
-    fetch('http://localhost:3000/lessons'),
-    fetch('http://localhost:3000/teachers')
+    fetch('https://cst3144-m01088037.onrender.com/lessons'),
+    fetch('https://cst3144-m01088037.onrender.com/teachers')
   ])
     .then(async ([lessonResponse, teacherResponse]) => {
       if (!lessonResponse.ok || !teacherResponse.ok) {
@@ -75,7 +75,7 @@ watch(searchQuery, (query) => {
   }
 
   fetch(
-    `http://localhost:3000/lessons/search?q=${encodeURIComponent(query.trim())}`
+    `https://cst3144-m01088037.onrender.com/lessons/search?q=${encodeURIComponent(query.trim())}`
   )
     .then(response => {
       if (!response.ok) {
@@ -270,7 +270,7 @@ async function checkout() {
     // Update available spaces using PUT.
     for (const item of bookingItems) {
       const response = await fetch(
-        `http://localhost:3000/lessons/${item.id}`,
+        `https://cst3144-m01088037.onrender.com/lessons/${item.id}`,
         {
           method: 'PUT',
           headers: {
@@ -294,7 +294,7 @@ async function checkout() {
     }
 
     // Save the order using POST.
-    const response = await fetch('http://localhost:3000/orders', {
+    const response = await fetch('https://cst3144-m01088037.onrender.com/orders', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
@@ -324,7 +324,7 @@ async function checkout() {
     for (const item of updatedItems.reverse()) {
       try {
         const response = await fetch(
-          `http://localhost:3000/lessons/${item.id}`,
+          `https://cst3144-m01088037.onrender.com/lessons/${item.id}`,
           {
             method: 'PUT',
             headers: {
@@ -403,7 +403,7 @@ function getLessonImage(topic) {
   const filename = images[topic.toLowerCase()]
 
   return filename
-    ? `http://localhost:3000/images/${filename}`
+    ? `https://cst3144-m01088037.onrender.com/images/${filename}`
     : ''
 }
 
