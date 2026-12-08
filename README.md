@@ -56,6 +56,6 @@ Open the local URL displayed in the Terminal.
 
 ## Deployment
 
-- Live application: To be added after GitHub Pages deployment.
+- Live application: https://noorfatima9292.github.io/cst3144-frontend/
 - Backend API: https://cst3144-m01088037.onrender.com
 - Lessons API: https://cst3144-m01088037.onrender.com/lessons
